@@ -1,0 +1,6 @@
+services:
+  apimeteringservice:
+    image: apimeteringservice
+    build:
+      context: .
+      dockerfile: ./Dockerfile
