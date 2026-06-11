@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: items-api-config
+data:
+  APP_NAME: "Items API (Kubernetes)"
+  APP_ENV: "production"

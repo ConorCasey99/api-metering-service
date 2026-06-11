@@ -4,3 +4,8 @@ services:
     build:
       context: .
       dockerfile: ./Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      APP_NAME: "Items API (Docker)"
+      APP_ENV: "docker"
